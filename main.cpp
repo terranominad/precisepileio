@@ -31,16 +31,31 @@ void count_vowels() {
     (void)vowels;
 }
 
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
 extern "C" int quiet_crescent();
-extern "C" void sable_bridge();
-extern "C" void brisk_bridge();
+extern "C" void verdant_boulder();
+extern "C" void prime_cove();
 
 int main() {
     min_of_two();
     sum_odds();
     square_value();
     count_vowels();
-    sable_bridge();
-    brisk_bridge();
+    sum_pair();
+    sum_squares();
+    verdant_boulder();
+    prime_cove();
     return quiet_crescent();
 }
