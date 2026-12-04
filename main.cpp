@@ -44,9 +44,26 @@ void sum_squares() {
     (void)acc;
 }
 
+void geometric_sum() {
+    int acc = 0;
+    int term = 1;
+    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
+    (void)acc;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int quiet_crescent();
-extern "C" void verdant_boulder();
-extern "C" void prime_cove();
+extern "C" void eager_ember();
+extern "C" void placid_haven();
+extern "C" void sable_lantern();
 
 int main() {
     min_of_two();
@@ -55,7 +72,10 @@ int main() {
     count_vowels();
     sum_pair();
     sum_squares();
-    verdant_boulder();
-    prime_cove();
+    geometric_sum();
+    count_spaces();
+    eager_ember();
+    placid_haven();
+    sable_lantern();
     return quiet_crescent();
 }
